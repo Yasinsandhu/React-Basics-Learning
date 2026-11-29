@@ -5,6 +5,7 @@ import {
   KeyboardEvents,
   EventChallenge,
 } from "./components/ButtonClickPractice";
+import { Parent } from "./components/Parent";
 
 function App() {
   return (
@@ -14,6 +15,7 @@ function App() {
       <DoubleClickPractice />
       <KeyboardEvents />
       <EventChallenge />
+      <Parent />
     </div>
   );
 }
