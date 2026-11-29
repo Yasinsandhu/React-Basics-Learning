@@ -42,7 +42,7 @@ const SavedProfile = () => {
       const savedData = localStorage.getItem("user");
 
       if (!savedData) {
-        console.log("No saved profile found!");
+        throw new Error("No saved profile found!");
       }
       const user = JSON.parse(savedData);
       console.log(user.name);
