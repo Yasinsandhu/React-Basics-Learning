@@ -1,9 +1,18 @@
 // Parent and Child Event Handling
+// import { Child } from "./Child";
+
+// export const Parent = () => {
+//   function handleMessage() {
+//     console.log("Hello from Parent!");
+//   }
+//   return <Child onClick={handleMessage} />;
+// };
+
 import { Child } from "./Child";
 
 export const Parent = () => {
-  function handleMessage() {
-    console.log("Hello from Parent!");
+  function handleLike() {
+    console.log("You liked this post!");
   }
-  return <Child onClick={handleMessage} />;
+  return <Child onLike={handleLike} />;
 };
