@@ -10,9 +10,27 @@
 
 import { Child } from "./Child";
 
+// export const Parent = () => {
+//   function handleLike() {
+//     console.log("You liked this post!");
+//   }
+//   return <Child onLike={handleLike} />;
+// };
+
+// export const Parent = () => {
+//   function showNotification() {
+//     console.log("New notification received!");
+//   }
+//   return <Child notify={showNotification} />;
+// };
+
 export const Parent = () => {
-  function handleLike() {
-    console.log("You liked this post!");
+  function handleIncrease() {
+    console.log("Increase clicked!");
   }
-  return <Child onLike={handleLike} />;
+  function handleDecrease() {
+    console.log("Decrease clicked!");
+  }
+
+  return <Child onIncrease={handleIncrease} onDecrease={handleDecrease} />;
 };
