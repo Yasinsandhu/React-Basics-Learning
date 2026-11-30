@@ -1,5 +1,7 @@
+import { Dog } from "./components/Dog";
+
 function App() {
-  return <h1>Test</h1>;
+  return <Dog />;
 }
 
 export default App;

@@ -1,8 +1,11 @@
 export const Bowl = (props) => {
   return (
     <div>
-      <span>{props.bowlShape}</span>
-      <span>{props.bowlStatus}</span>
+      <span>
+        <p>
+          Bowl Shape is {props.bowlShape} and it's {props.bowlStatus}{" "}
+        </p>
+      </span>
     </div>
   );
 };
