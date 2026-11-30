@@ -13,6 +13,8 @@ import {
   FunctionExpressionPractice,
 } from "./components/WaysToWriteEventHandlers";
 import { LoginPractice, TogglePractice } from "./components/ErrorHandling";
+import { Product } from "./components/CombinePractice";
+
 function App() {
   return (
     <div>
@@ -29,6 +31,7 @@ function App() {
       <FunctionExpressionPractice />
       <LoginPractice />
       <TogglePractice />
+      <Product />
     </div>
   );
 }
