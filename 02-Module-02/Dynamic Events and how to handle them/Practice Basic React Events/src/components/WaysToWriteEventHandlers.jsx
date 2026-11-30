@@ -116,4 +116,23 @@ export const FunctionDeclarationPractice = () => {
 };
 
 // ========================================== //
-// Function Expression (ES6)
+// // Function Expression (ES6)
+
+// export const FunctionExpressionPractice = () => {
+//   const handleClick = () => {
+//     console.log("Fourth handler style works!");
+//   };
+
+//   return (
+//     <button style={{ backgroundColor: "pink" }} onClick={handleClick}>
+//       Click me
+//     </button>
+//   );
+// };
+
+export const FunctionExpressionPractice = () => {
+  const handleClick = () => {
+    console.log("This event is handled by Function Expression ES6");
+  };
+  return <button onClick={handleClick}>Function Expression ES6</button>;
+};

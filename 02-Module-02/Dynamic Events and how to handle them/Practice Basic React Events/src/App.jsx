@@ -10,6 +10,7 @@ import {
   InlineHandlerPractice,
   InlineArrowPractice,
   FunctionDeclarationPractice,
+  FunctionExpressionPractice,
 } from "./components/WaysToWriteEventHandlers";
 
 function App() {
@@ -24,6 +25,8 @@ function App() {
       <InlineHandlerPractice />
       <InlineArrowPractice />
       <FunctionDeclarationPractice />
+      <br />
+      <FunctionExpressionPractice />
     </div>
   );
 }
