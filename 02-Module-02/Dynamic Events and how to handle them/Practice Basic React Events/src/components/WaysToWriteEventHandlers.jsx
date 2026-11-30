@@ -1,15 +1,53 @@
 // : Inline Anonymous Function (ES5).
 
+// export const InlineHandlerPractice = () => {
+//   return (
+//     <button
+//       onClick={function () {
+//         console.log(
+//           "First handler style works! => Inline Anonymous Function (ES5)",
+//         );
+//       }}
+//     >
+//       Click Me
+//     </button>
+//   );
+// };
+
+// export const InlineHandlerPractice = () => {
+//   return (
+//     <button
+//       onClick={function () {
+//         console.log("AnonymousFunction: Saad Sandhu Here");
+//       }}
+//     >
+//       Show Me Name
+//     </button>
+//   );
+// };
+
 export const InlineHandlerPractice = () => {
   return (
     <button
-      onClick={function handleClick() {
-        console.log(
-          "First handler style works! => Inline Anonymous Function (ES5)",
-        );
+      onClick={function () {
+        console.log("This is Inline Anonymous Function ES5");
       }}
     >
-      Click Me
+      Button for Inline Anonymous Function (ES5)
     </button>
   );
 };
+
+// export const InlineHandlerPractice = () => {
+//   return (
+//     <button
+//       onDoubleClick={function () {
+//         alert("Alert with Anonymous Function (ES6)");
+//       }}
+//     >
+//       Show Alert
+//     </button>
+//   );
+// };
+
+//*******************************************//
