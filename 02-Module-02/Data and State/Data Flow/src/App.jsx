@@ -1,7 +1,7 @@
 import { Dog } from "./components/DogPuppyBowl/Dog";
 import { Product } from "./components/ProductInfo/Product";
 import { StudentsInfo } from "./components/StudentInfo/Students";
-import { ProductsCatalog } from "./components/Mini Product Catalog/ProductCatalog";
+import { ProductsCatalog } from "./components/Mini Product Catalog/MiniProductCatalog";
 
 function App() {
   return (

@@ -1,3 +1,5 @@
+import { MiniProductCard } from "../Mini Product Catalog/MiniProductCard";
+
 export const ProductsCatalog = () => {
   const products = [
     {
@@ -53,7 +55,9 @@ export const ProductsCatalog = () => {
   return (
     <div>
       {products.map((product) => (
-        <div key={product.id}></div>
+        <div key={product.id}>
+          <MiniProductCard product={product} />
+        </div>
       ))}
     </div>
   );
