@@ -17,6 +17,15 @@ export const LoginPractice = () => {
 
 // TogglePractice
 export const TogglePractice = () => {
-    let isOn = false
-    
-}
+  let isOn = false;
+
+  const handleToggle = () => {
+    isOn = !isOn;
+    if (isOn) {
+      console.log("ON");
+    } else {
+      console.log("OFF");
+    }
+  };
+  return <button onClick={handleToggle}>Click me</button>;
+};

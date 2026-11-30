@@ -12,7 +12,7 @@ import {
   FunctionDeclarationPractice,
   FunctionExpressionPractice,
 } from "./components/WaysToWriteEventHandlers";
-import { LoginPractice } from "./components/ErrorHandling";
+import { LoginPractice, TogglePractice } from "./components/ErrorHandling";
 function App() {
   return (
     <div>
@@ -28,6 +28,7 @@ function App() {
       <br />
       <FunctionExpressionPractice />
       <LoginPractice />
+      <TogglePractice />
     </div>
   );
 }
