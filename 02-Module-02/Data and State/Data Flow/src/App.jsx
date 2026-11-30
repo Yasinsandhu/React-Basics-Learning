@@ -1,7 +1,13 @@
-import { Dog } from "./components/Dog";
+import { Dog } from "./components/DogPuppyBowl/Dog";
+import { Product } from "./components/ProductInfo/Product";
 
 function App() {
-  return <Dog />;
+  return (
+    <div>
+      <Dog />;
+      <Product />;
+    </div>
+  );
 }
 
 export default App;
