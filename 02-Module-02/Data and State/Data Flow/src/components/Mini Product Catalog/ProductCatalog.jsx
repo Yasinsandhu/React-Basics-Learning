@@ -1,0 +1,60 @@
+export const ProductsCatalog = () => {
+  const products = [
+    {
+      id: 1,
+      name: "Wireless Noise-Canceling Headphones",
+      price: 199.99,
+      category: "Electronics",
+      discount: 15, // percentage
+      inStock: true,
+    },
+    {
+      id: 2,
+      name: "Mechanical Gaming Keyboard",
+      price: 89.5,
+      category: "Electronics",
+      discount: 0,
+      inStock: true,
+    },
+    {
+      id: 3,
+      name: "Cotton Crewneck T-Shirt",
+      price: 24.99,
+      category: "Apparel",
+      discount: 10,
+      inStock: false,
+    },
+    {
+      id: 4,
+      name: "Stainless Steel Water Bottle",
+      price: 18.0,
+      category: "Home & Kitchen",
+      discount: 5,
+      inStock: true,
+    },
+    {
+      id: 5,
+      name: "Running Shoes",
+      price: 120.0,
+      category: "Footwear",
+      discount: 20,
+      inStock: true,
+    },
+    {
+      id: 6,
+      name: "Leather Wallet",
+      price: 45.0,
+      category: "Accessories",
+      discount: 0,
+      inStock: false,
+    },
+  ];
+
+  return (
+    <div>
+      {products.map((product) => (
+        <div key={product.id}></div>
+      ))}
+    </div>
+  );
+};
