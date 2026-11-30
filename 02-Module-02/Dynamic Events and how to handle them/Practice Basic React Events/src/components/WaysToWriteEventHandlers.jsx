@@ -51,3 +51,17 @@ export const InlineHandlerPractice = () => {
 // };
 
 //*******************************************//
+
+// Inline Arrow Function (ES6)
+
+export const InlineArrowPractice = () => {
+  return (
+    <button
+      onClick={() => {
+        console.log("Second handler style works!");
+      }}
+    >
+      Click me
+    </button>
+  );
+};

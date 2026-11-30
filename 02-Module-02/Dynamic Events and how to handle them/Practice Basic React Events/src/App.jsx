@@ -6,7 +6,10 @@ import {
   EventChallenge,
 } from "./components/ButtonClickPractice";
 import { Parent } from "./components/Parent";
-import { InlineHandlerPractice } from "./components/WaysToWriteEventHandlers";
+import {
+  InlineHandlerPractice,
+  InlineArrowPractice,
+} from "./components/WaysToWriteEventHandlers";
 
 function App() {
   return (
@@ -18,6 +21,7 @@ function App() {
       <EventChallenge />
       <Parent />
       <InlineHandlerPractice />
+      <InlineArrowPractice />
     </div>
   );
 }
