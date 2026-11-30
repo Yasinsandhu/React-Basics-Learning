@@ -1,5 +1,6 @@
+import { Child } from "./Child";
+
 // Parent and Child Event Handling
-// import { Child } from "./Child";
 
 // export const Parent = () => {
 //   function handleMessage() {
@@ -7,8 +8,6 @@
 //   }
 //   return <Child onClick={handleMessage} />;
 // };
-
-import { Child } from "./Child";
 
 // export const Parent = () => {
 //   function handleLike() {
@@ -24,13 +23,32 @@ import { Child } from "./Child";
 //   return <Child notify={showNotification} />;
 // };
 
+// export const Parent = () => {
+//   function handleIncrease() {
+//     console.log("Increase clicked!");
+//   }
+//   function handleDecrease() {
+//     console.log("Decrease clicked!");
+//   }
+
+//   return <Child onIncrease={handleIncrease} onDecrease={handleDecrease} />;
+// };
+
 export const Parent = () => {
+  let count = 0;
   function handleIncrease() {
-    console.log("Increase clicked!");
-  }
-  function handleDecrease() {
-    console.log("Decrease clicked!");
+    count++;
   }
 
-  return <Child onIncrease={handleIncrease} onDecrease={handleDecrease} />;
+  function handleDecrease() {
+    count--;
+  }
+
+  return (
+    <Child
+      onCount={count}
+      onIncrease={handleIncrease}
+      onDecrease={handleDecrease}
+    />
+  );
 };

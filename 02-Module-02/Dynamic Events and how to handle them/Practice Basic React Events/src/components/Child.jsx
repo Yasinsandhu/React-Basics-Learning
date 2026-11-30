@@ -17,6 +17,7 @@ export const Child = (props) => {
     <div>
       <button onClick={props.onIncrease}>Increase</button>
       <button onClick={props.onDecrease}>Decrease</button>
+      <p>Count: {props.onCount}</p>
     </div>
   );
 };
