@@ -9,6 +9,7 @@ import { Parent } from "./components/Parent";
 import {
   InlineHandlerPractice,
   InlineArrowPractice,
+  FunctionDeclarationPractice,
 } from "./components/WaysToWriteEventHandlers";
 
 function App() {
@@ -22,6 +23,7 @@ function App() {
       <Parent />
       <InlineHandlerPractice />
       <InlineArrowPractice />
+      <FunctionDeclarationPractice />
     </div>
   );
 }

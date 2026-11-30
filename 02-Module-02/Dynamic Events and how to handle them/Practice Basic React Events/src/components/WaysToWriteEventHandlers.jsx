@@ -54,14 +54,66 @@ export const InlineHandlerPractice = () => {
 
 // Inline Arrow Function (ES6)
 
+// export const InlineArrowPractice = () => {
+//   return (
+//     <button
+//       onClick={() => {
+//         console.log("Second handler style works!");
+//       }}
+//     >
+//       Click me
+//     </button>
+//   );
+// };
+
+// export const InlineArrowPractice = () => {
+//   return (
+//     <button
+//       onMouseOver={() => {
+//         alert("This is Inline Arrow Function");
+//       }}
+//     >
+//       Inline Arrow Function ES6
+//     </button>
+//   );
+// };
+
 export const InlineArrowPractice = () => {
   return (
     <button
+      style={{ backgroundColor: "Green" }}
       onClick={() => {
-        console.log("Second handler style works!");
+        console.log("This is Inline Anonymous Function (ES5)");
       }}
     >
-      Click me
+      Inline Anonymous Arrow Function (ES6){" "}
     </button>
   );
 };
+
+// ========================================//
+
+// Function Declaration
+
+// export const FunctionDeclarationPractice = () => {
+//   function handleClick() {
+//     console.log("Third handler style works!");
+//   }
+
+//   return <button onClick={handleClick}>Click me</button>;
+// };
+
+export const FunctionDeclarationPractice = () => {
+  function handleClick() {
+    console.log("This is normal JS Function Declaration");
+  }
+
+  return (
+    <button style={{ backgroundColor: "Black" }} onClick={handleClick}>
+      Function Declaration
+    </button>
+  );
+};
+
+// ========================================== //
+// Function Expression (ES6)
