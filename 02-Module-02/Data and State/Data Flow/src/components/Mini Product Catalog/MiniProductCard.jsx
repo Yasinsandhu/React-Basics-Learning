@@ -5,20 +5,31 @@ export const MiniProductCard = ({
   let finalPrice = price - discountAmount;
 
   return (
-    <div>
+    <div className="product-card">
       <p>Name:{name}</p>
-      <p>Price: Rs {Math.trunc(price.toLocaleString("en-PK"))}</p>
+      <p>Price: Rs {price.toLocaleString("en-PK")}</p>
       <p>Category:{category}</p>
       <p>
         {discount > 0 && (
           <span className="discount-badge">Discount: {discount}% OFF</span>
         )}
       </p>
-      <p>Final Price: {Math.trunc(finalPrice.toLocaleString("en-PK"))}</p>
+      <p>
+        {discount > 0 ? (
+          <span>Final Price: {finalPrice}</span>
+        ) : (
+          <span>Price {price}</span>
+        )}
+      </p>
+
       {inStock ? (
-        <span style={{ color: "green" }}>Available</span>
+        <span style={{ color: "green" }} className="stock-available">
+          Available
+        </span>
       ) : (
-        <span style={{ color: "red" }}>Out of Stock</span>
+        <span style={{ color: "red" }} className="stock-unavailable">
+          Out of Stock
+        </span>
       )}
     </div>
   );

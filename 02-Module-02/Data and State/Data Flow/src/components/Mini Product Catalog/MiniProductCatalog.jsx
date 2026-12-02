@@ -55,18 +55,19 @@ export const ProductsCatalog = () => {
   let outOfStock = products.filter((eachProduct) => !eachProduct.inStock);
 
   return (
-    <div>
-      <h2>Products List</h2>
-      <h4>Total Products: {products.length}</h4>
-      <h5>{outOfStock.length} Products are out of stock</h5>
-      <div>
+    <div className="catalog-container">
+      <h2 className="catalog-title">Products List</h2>
+      <div className="catalog-summary">
+        <h4>Total Products: {products.length}</h4>
+        <h5>{outOfStock.length} Products are out of stock</h5>
+      </div>
+      <div className="product-grid">
         {products.map((product) => (
           <div key={product.id}>
             <MiniProductCard product={product} />
           </div>
         ))}
       </div>
-      ;
     </div>
   );
 };
