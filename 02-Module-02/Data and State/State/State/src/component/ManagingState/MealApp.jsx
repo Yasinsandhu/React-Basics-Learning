@@ -1,13 +1,20 @@
+import { useState } from "react";
+import { MealsList } from "./MealsList";
+import { Counter } from "./Counter";
+
 export const MealApp = () => {
-  let meals = ["Breakfast", "Lunch", "Dinner"];
+  const [meals, setMeals] = useState(["Breakfast", "Lunch", "Dinner"]);
+
+  const handleMealEaten = () => {
+
+  };
+
+  
   return (
     <div>
-      <h1>My Daily Meals</h1>;
-      <ul>
-        {meals.map((meal) => (
-          <li key={meal}>{meal}</li>
-        ))}
-      </ul>
+      <h1>My Daily Meals</h1>
+      <MealsList meals={meals} />
+      <Counter meals={meals} />
     </div>
   );
 };

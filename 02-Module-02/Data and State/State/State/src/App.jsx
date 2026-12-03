@@ -3,8 +3,8 @@ import { MealApp } from "./component/ManagingState/MealApp";
 function App() {
   return (
     <div>
-      <Counter />
       <MealApp />
+      {/* <Counter /> */}
     </div>
   );
 }
