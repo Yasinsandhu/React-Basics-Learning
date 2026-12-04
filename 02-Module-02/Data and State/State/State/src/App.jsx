@@ -8,6 +8,7 @@ function App() {
     name: "Saad",
     age: 22,
     course: "React Development",
+    email: "saad@example.com",
   });
 
   return (
