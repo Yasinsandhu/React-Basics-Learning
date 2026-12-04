@@ -1,10 +1,18 @@
-import { Counter } from "./component/Counter";
-import { MealApp } from "./component/ManagingState/MealApp";
+// import { Counter } from "./component/Counter";
+// import { MealApp } from "./component/StateLiftingUp/MealApp";
+import { useState } from "react";
+import { Dashboard } from "./component/PropDrilling/Dashboard";
+
 function App() {
+  const [student, setStudent] = useState({
+    name: "Saad",
+    age: 22,
+    course: "React Development",
+  });
+
   return (
     <div>
-      <MealApp />
-      {/* <Counter /> */}
+      <Dashboard student={student} />
     </div>
   );
 }
