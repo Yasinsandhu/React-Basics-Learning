@@ -12,15 +12,15 @@ const students = [
     name: "Bilal Ahmed",
     age: 22,
     course: "Software Engineering",
-    marks: 76,
-    isActive: true,
+    marks: 56,
+    isActive: false,
   },
   {
     id: 103,
     name: "Zainab Tariq",
     age: 21,
     course: "Data Science",
-    marks: 92,
+    marks: 62,
     isActive: false,
   },
   {
@@ -28,7 +28,7 @@ const students = [
     name: "Usman Ali",
     age: 23,
     course: "Information Technology",
-    marks: 81,
+    marks: 51,
     isActive: true,
   },
   {
@@ -41,4 +41,4 @@ const students = [
   },
 ];
 
-export default students
+export default students;
