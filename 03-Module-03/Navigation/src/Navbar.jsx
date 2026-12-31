@@ -1,12 +1,13 @@
 import { Link } from "react-router-dom";
 
-function Navbar() {
+const Navbar = () => {
   return (
     <nav>
       <Link to="/">Home</Link>
-      <Link to="/about">About</Link>
+      <Link to="/Courses">Courses</Link>
+      <Link to="/Profile">Profile</Link>
     </nav>
   );
-}
+};
 
 export default Navbar;

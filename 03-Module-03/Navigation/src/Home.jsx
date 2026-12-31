@@ -1,9 +1,7 @@
-function Home() {
-  return (
-    <div>
-      <h1>Welcome to Home Page</h1>
-    </div>
-  );
+const Home = () => {
+    return(
+        <h1>About</h1>
+    )
 }
 
-export default Home;
+export default Home
