@@ -1,13 +1,15 @@
-import { useState } from "react";
-
-const AccountStatus = () => {
-  const [isLoggedIn, setIsLoggedIn] = useState(false);
-
+const AccountStatus = ({ isLoggedIn, setIsLoggedIn }) => {
   return (
     <div>
       <button onClick={() => setIsLoggedIn(!isLoggedIn)}>
         {isLoggedIn ? "Logout" : "Login"}
       </button>
+
+      <p>
+        {isLoggedIn
+          ? "Welcome! You are logged in."
+          : "Please login to continue."}
+      </p>
     </div>
   );
 };
