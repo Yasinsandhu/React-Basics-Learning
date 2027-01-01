@@ -2,17 +2,17 @@
 const tasks = [
   {
     id: 1,
-    title: "Complete project proposal",
+    title: "React Seekh lo",
     isCompleted: false,
   },
   {
     id: 2,
-    title: "Review team feedback",
+    title: "Task 2",
     isCompleted: false,
   },
   {
     id: 3,
-    title: "Prepare presentation slides",
+    title: "Task 3",
     isCompleted: false,
   },
 ];
