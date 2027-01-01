@@ -15,7 +15,7 @@ const App = () => {
       <AccountStatus isLoggedIn={isLoggedIn} setIsLoggedIn={setIsLoggedIn} />
 
       <Routes>
-        <Route path="/" element={<Home />} />
+        <Route path="/" element={<Home isLoggedIn={isLoggedIn} />} />
         <Route path="/courses" element={<Courses isLoggedIn={isLoggedIn} />} />
         <Route path="/profile" element={<Profile isLoggedIn={isLoggedIn} />} />
       </Routes>
